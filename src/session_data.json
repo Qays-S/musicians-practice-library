@@ -1,0 +1,45 @@
+{
+  "sessions": [
+    {
+      "session_id": "9ed011e5-c1ce-4f01-9303-e745aa3d60f6",
+      "username": "qshashaa",
+      "timestamp": "2026-03-26T08:57:43.765916",
+      "reference_file": "timing ref.wav",
+      "practice_file": "timing practice.wav",
+      "reference_path": "C:/Users/qays1/Documents/test audio/timing ref.wav",
+      "practice_path": "C:/Users/qays1/Documents/test audio/timing practice.wav",
+      "instrument": "Piano",
+      "overall_score": 93.1,
+      "pitch_score": 96.80922431865828,
+      "timing_score": 84.52003023431593,
+      "grade": "A",
+      "pitch_details": {
+        "average_error_cents": 7.976939203354296,
+        "accurate_notes": 905,
+        "total_notes": 954,
+        "accuracy_percentage": 94.86373165618448
+      },
+      "timing_details": {
+        "matched_notes": 5,
+        "missed_notes": 0,
+        "extra_notes": 0,
+        "total_ref_notes": 5,
+        "total_live_notes": 5,
+        "mean_error": 46.43990929705222,
+        "std_error": 54.157775422418034,
+        "max_early": -92.87981859410444,
+        "max_late": 69.65986394557788,
+        "accuracy_percentage": 100.0
+      },
+      "saved_at": "2026-03-26T08:57:43.765949",
+      "note": "Used a desktop application for the piano"
+    }
+  ],
+  "users": {
+    "qshashaa": {
+      "first_name": "Qays",
+      "last_name": "Shashaa",
+      "created_at": "2026-03-26T09:06:11.195803"
+    }
+  }
+}
